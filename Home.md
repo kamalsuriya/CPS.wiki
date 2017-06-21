@@ -155,7 +155,8 @@ Sample:
   <pop>2</pop>
   <state>sample string 3</state>
 </Population>
-POST api/Populations/Post
+
+# POST api/Populations/Post
 Request Information
 URI Parameters
 None.
